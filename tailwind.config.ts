@@ -11,6 +11,13 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        accent: "#70DE08",
+        complimentary1: "#E85F8D",
+        complimentary2: "#FF8F69",
+      },
+      fontFamily: {
+        supreme: ["var(--font-supreme)", "sans-serif"],
+        clash: ["var(--font-clash-grotesk)", "sans-serif"],
       },
     },
   },

@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
-const geistSans = localFont({
-  src: "./fonts/GeistVF.woff",
-  variable: "--font-geist-sans",
-  weight: "100 900",
+const supreme = localFont({
+  src: "./fonts/Supreme.woff2",
+  variable: "--font-supreme",
+  weight: "100 200 300 400 500 600 700 800 900",
 });
-const geistMono = localFont({
-  src: "./fonts/GeistMonoVF.woff",
-  variable: "--font-geist-mono",
-  weight: "100 900",
+const clashGrotesk = localFont({
+  src: "./fonts/ClashGrotesk.woff2",
+  variable: "--font-clash-grotesk",
+  weight: "100 200 300 400 500 600 700 800 900",
 });
 
 export const metadata: Metadata = {
@@ -26,9 +28,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${supreme.variable} ${clashGrotesk.variable} font-supreme antialiased bg-background text-white uppercase`}
       >
-        {children}
+        <div className="max-w-screen-2xl p-6 mx-auto">
+          <Navbar />
+          <main className="h-full w-full mt-12">{children}</main>
+          <Footer />
+        </div>
       </body>
     </html>
   );
